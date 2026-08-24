@@ -1,0 +1,22 @@
+Meridian Manufacturing Co. -- FY2024 Sustainability Report
+Section: Responsible Supply Chain
+
+Meridian sources raw materials and components from approximately 340 direct
+(Tier 1) suppliers. In FY2024, Meridian's Supplier Code of Conduct audit
+program assessed 68 suppliers representing roughly 71% of total procurement
+spend, up from 52 suppliers (58% of spend) in FY2023. The audits, conducted
+by a third-party auditor, cover labor practices, workplace safety,
+anti-corruption, and environmental compliance.
+
+Of the 68 suppliers audited in FY2024, 61 passed with no material findings,
+6 passed with minor corrective action plans (primarily related to chemical
+storage documentation), and 1 supplier was placed on a 90-day remediation
+plan for inadequate wastewater discharge records; Meridian did not terminate
+any supplier relationships in FY2024 as a result of audit findings.
+
+Meridian's Scope 3 Category 1 (Purchased Goods & Services) emissions are
+calculated using a spend-based method with sector-average emission factors,
+covering both manufactured goods and materials and IT/professional
+services spend. Meridian has begun piloting supplier-specific emissions
+data collection with its top 10 suppliers by spend, aiming to shift 25% of
+Category 1 emissions to supplier-specific factors by FY2026.

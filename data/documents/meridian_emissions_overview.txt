@@ -1,0 +1,29 @@
+Meridian Manufacturing Co. -- FY2024 Sustainability Report
+Section: Greenhouse Gas Emissions Overview
+
+Meridian Manufacturing Co. calculates and reports its greenhouse gas (GHG)
+inventory in accordance with the GHG Protocol Corporate Accounting and
+Reporting Standard. In FY2024, Meridian's total Scope 1 and Scope 2
+(market-based) emissions were approximately 9,300 tCO2e, a reduction of
+roughly 11% from the FY2022 baseline of 10,400 tCO2e. Scope 3 emissions,
+covering purchased goods and services, upstream transportation, business
+travel, employee commuting, and waste, were approximately 22,300 tCO2e in
+FY2024.
+
+The reduction was driven primarily by two initiatives: the Ohio plant's
+boiler electrification project, completed in Q3 FY2023, which cut natural
+gas consumption by 18%, and an expanded renewable energy certificate (REC)
+purchasing program that covered 30% of total electricity demand across all
+four facilities by the end of FY2024, up from 5% in FY2022.
+
+Meridian has adopted a science-based target aligned with the Science Based
+Targets initiative's (SBTi) cross-sector 1.5C pathway, committing to a 4.2%
+year-over-year reduction in absolute Scope 1 and market-based Scope 2
+emissions through 2033, using FY2022 as the base year. As of the FY2024
+reporting period, Meridian is on track against this pathway.
+
+Meridian's Texas plant, which added a new production line in FY2023 to meet
+growing demand, saw a 5% year-over-year increase in facility-level Scope 1
+emissions and is the only facility currently off track against its
+site-level allocation of the corporate target. A dedicated efficiency
+retrofit for the Texas facility is planned for FY2025.

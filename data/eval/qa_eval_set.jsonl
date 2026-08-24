@@ -1,0 +1,24 @@
+{"id": "q01", "question": "What was Meridian's total Scope 1 and Scope 2 market-based emissions in FY2024?", "relevant_doc_ids": ["meridian_emissions_overview.txt"], "expected_answer_keywords": ["9,300", "9300"]}
+{"id": "q02", "question": "What percentage of Meridian's electricity was covered by retired RECs in FY2024?", "relevant_doc_ids": ["meridian_renewable_energy.txt", "meridian_emissions_overview.txt"], "expected_answer_keywords": ["30%"]}
+{"id": "q03", "question": "How much water did Meridian withdraw across its facilities in FY2024?", "relevant_doc_ids": ["meridian_water_stewardship.txt"], "expected_answer_keywords": ["184 million"]}
+{"id": "q04", "question": "What is Meridian's landfill diversion rate target for FY2030?", "relevant_doc_ids": ["meridian_waste_circularity.txt"], "expected_answer_keywords": ["75%"]}
+{"id": "q05", "question": "What percentage of Meridian's management-level positions are held by women?", "relevant_doc_ids": ["meridian_dei_workforce.txt"], "expected_answer_keywords": ["27%"]}
+{"id": "q06", "question": "How many independent directors sit on Meridian's Board?", "relevant_doc_ids": ["meridian_governance_board.txt"], "expected_answer_keywords": ["seven", "7"]}
+{"id": "q07", "question": "What share of Meridian's procurement spend was covered by supplier audits in FY2024?", "relevant_doc_ids": ["meridian_supply_chain.txt"], "expected_answer_keywords": ["71%"]}
+{"id": "q08", "question": "What was Meridian's Total Recordable Incident Rate in FY2024?", "relevant_doc_ids": ["meridian_safety_health.txt"], "expected_answer_keywords": ["1.8"]}
+{"id": "q09", "question": "What drove Solstice Renewables' Scope 3 emissions in FY2024?", "relevant_doc_ids": ["solstice_emissions_overview.txt"], "expected_answer_keywords": ["panel", "48,000"]}
+{"id": "q10", "question": "What percentage of Solstice Renewables' direct workforce are women?", "relevant_doc_ids": ["solstice_workforce.txt"], "expected_answer_keywords": ["29%"]}
+{"id": "q11", "question": "How many acres does Solstice Renewables' operating solar portfolio occupy?", "relevant_doc_ids": ["solstice_land_biodiversity.txt"], "expected_answer_keywords": ["14,200"]}
+{"id": "q12", "question": "What share of Solstice's top-tier equipment suppliers passed audit with no material findings in FY2024?", "relevant_doc_ids": ["solstice_supply_chain.txt"], "expected_answer_keywords": ["100%", "22"]}
+{"id": "q13", "question": "Which Meridian facility is off track against its emissions target and why?", "relevant_doc_ids": ["meridian_emissions_overview.txt"], "expected_answer_keywords": ["Texas"]}
+{"id": "q14", "question": "What safety training does Solstice require of its EPC contractor site supervisors?", "relevant_doc_ids": ["solstice_workforce.txt"], "expected_answer_keywords": ["OSHA"]}
+{"id": "q15", "question": "What is Meridian's target for reducing water withdrawal intensity by FY2030?", "relevant_doc_ids": ["meridian_water_stewardship.txt"], "expected_answer_keywords": ["20%"]}
+{"id": "q16", "question": "Does Solstice Renewables currently have an SBTi-validated emissions reduction target?", "relevant_doc_ids": ["solstice_emissions_overview.txt"], "expected_answer_keywords": ["FY2026"]}
+{"id": "p01", "question": "How is Meridian cutting down on burning fuel on-site at its facilities?", "relevant_doc_ids": ["meridian_emissions_overview.txt"], "expected_answer_keywords": ["boiler", "natural gas"]}
+{"id": "p02", "question": "What is Meridian doing to make its electricity supply greener?", "relevant_doc_ids": ["meridian_renewable_energy.txt"], "expected_answer_keywords": ["REC", "solar"]}
+{"id": "p03", "question": "Is Meridian using less freshwater than before, and how?", "relevant_doc_ids": ["meridian_water_stewardship.txt"], "expected_answer_keywords": ["recycling", "184"]}
+{"id": "p04", "question": "How does Meridian handle scrap and rubbish from its factories?", "relevant_doc_ids": ["meridian_waste_circularity.txt"], "expected_answer_keywords": ["recycling", "landfill"]}
+{"id": "p05", "question": "What steps has Solstice taken to protect wildlife near its solar farms?", "relevant_doc_ids": ["solstice_land_biodiversity.txt"], "expected_answer_keywords": ["pollinator", "biodiversity"]}
+{"id": "p06", "question": "How does Solstice make sure its component suppliers aren't using forced labor?", "relevant_doc_ids": ["solstice_supply_chain.txt"], "expected_answer_keywords": ["traceability", "forced labor"]}
+{"id": "p07", "question": "What was Meridian's LTIR figure in FY2024?", "relevant_doc_ids": ["meridian_safety_health.txt"], "expected_answer_keywords": ["0.6"]}
+{"id": "p08", "question": "What VPPA did Meridian sign and when?", "relevant_doc_ids": ["meridian_renewable_energy.txt"], "expected_answer_keywords": ["West Texas", "2024"]}

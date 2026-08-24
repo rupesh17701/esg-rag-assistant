@@ -1,0 +1,19 @@
+Solstice Renewables Inc. -- FY2024 Sustainability Report
+Section: Responsible Sourcing
+
+Solar module procurement is Solstice's most significant supply chain
+exposure. In FY2024, 100% of crystalline silicon modules procured were
+sourced from suppliers participating in an independent supply chain
+traceability program covering polysilicon origin, in line with Solstice's
+policy -- adopted in FY2022 -- of not sourcing modules or polysilicon from
+regions flagged for forced labor risk by recognized third-party monitors.
+
+Solstice audited 22 of its top-tier equipment suppliers (modules,
+inverters, and racking) in FY2024, representing approximately 88% of
+procurement spend by value. All 22 suppliers passed audit with no material
+labor or environmental findings requiring a corrective action plan.
+
+Battery storage procurement, a growing share of Solstice's supply chain as
+the company's storage-plus-solar project pipeline expands, is subject to a
+separate supplier code addendum introduced in FY2024 covering responsible
+sourcing of battery-grade lithium and cobalt.
