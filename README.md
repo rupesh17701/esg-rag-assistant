@@ -10,6 +10,8 @@ Hire RAG Engineers 2026](https://www.kore1.com/hire-rag-engineers-2026/)),
 so that's what this project is built to demonstrate.
 
 ![CI](https://github.com/rupesh17701/esg-rag-assistant/actions/workflows/ci.yml/badge.svg)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 ![Retrieval comparison](docs/screenshots/retrieval_comparison.png)
 
